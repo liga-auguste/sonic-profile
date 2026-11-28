@@ -1,5 +1,15 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 195,
+    "fetched_at": "2026-11-28T14:46:35.810757+00:00",
+    "new_artists": 0,
+    "new_tracks": 0,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261128_144634.json",
+    "artists": [],
+    "tracks": []
+  },
+  {
     "id": 194,
     "fetched_at": "2026-11-27T15:51:39.748755+00:00",
     "new_artists": 0,
