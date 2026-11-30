@@ -1,5 +1,71 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 197,
+    "fetched_at": "2026-11-30T17:50:31.478900+00:00",
+    "new_artists": 3,
+    "new_tracks": 3,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261130_175028.json",
+    "artists": [
+      {
+        "id": "32ogthv0BdaSMPml02X9YB",
+        "name": "The Cinematic Orchestra",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb9e2576943e27fcddc3bb3646",
+        "genres": [
+          "jazz",
+          "electronic",
+          "downtempo",
+          "chillout",
+          "ninja tune"
+        ]
+      },
+      {
+        "id": "7bPs6jf983f0bjRAt1yxDM",
+        "name": "Patrick Watson",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb9c03a1f4bbef91ba5451a9c2",
+        "genres": [
+          "indie",
+          "singer-songwriter",
+          "folk",
+          "canadian",
+          "alternative"
+        ]
+      },
+      {
+        "id": "2KjAo6wVc9d2WcxdxSArpV",
+        "name": "RY X",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb0f8c1383026ad2bbdc1a2f06",
+        "genres": [
+          "folk",
+          "indie",
+          "singer-songwriter",
+          "indie folk",
+          "australian"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "7B32ckntos5QYbV9o7GF3q",
+        "name": "Are You My Woman? (Tell Me So)",
+        "artist": "The Chi-Lites",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02b5debf0e70e5b8184572a43c"
+      },
+      {
+        "id": "1B2CMBgO9zJ36NQvrEN8GG",
+        "name": "Missing You - Remix",
+        "artist": "LEISURE, Tentendo",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e026c7329c7e838b30226f7c42a"
+      },
+      {
+        "id": "0M4UnDCZ4RIyBlwtA1JQHj",
+        "name": "Ein deutsches Requiem, Op. 45: IV. Wie lieblich sind deine Wohnungen - Mäßig bewegt",
+        "artist": "Johannes Brahms, Junger Kammerchor Rhein-Neckar, Junge Kammerphilharmonie Rhein-Neckar, Thomas Kalb",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02271e6325209747c047839262"
+      }
+    ]
+  },
+  {
     "id": 196,
     "fetched_at": "2026-11-29T14:46:28.602975+00:00",
     "new_artists": 0,

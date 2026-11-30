@@ -6,13 +6,10 @@ export const VENN_DATA = {
     "Bonobo",
     "DOPE LEMON",
     "Daniel Stark",
-    "Elder Island",
     "Fink",
     "Golf Trip",
     "Kowloon",
     "Kraak & Smaak",
-    "Laura Misch",
-    "Maribou State",
     "Marlon Funaki",
     "Martin Roth",
     "Matt Storm",
@@ -20,8 +17,11 @@ export const VENN_DATA = {
     "Mynolia",
     "NoMBe",
     "Olympia Vitalis",
+    "Patrick Watson",
+    "RY X",
     "SAULT",
     "Session Victim",
+    "The Cinematic Orchestra",
     "Vega Trails",
     "Vraell"
   ],
@@ -67,7 +67,6 @@ export const VENN_DATA = {
     "Octave Lissner",
     "Ola Gjeilo",
     "Olivia Dean",
-    "Orchestra of the Age of Enlightenment",
     "Ottorino Respighi",
     "Rikas",
     "Sufjan Stevens",
@@ -89,12 +88,14 @@ export const VENN_DATA = {
   ],
   "SL": [
     "Max Richter",
+    "Orchestra of the Age of Enlightenment",
     "Parcels"
   ],
   "ML": [
     "Ava Joe",
     "Collegium Vocale Gent",
     "Dojo Cuts",
+    "Loma",
     "Martin Luke Brown",
     "Nick Mulvey",
     "Radiohead",
@@ -108,7 +109,6 @@ export const VENN_DATA = {
     "Hania Rani",
     "Jungle",
     "LEISURE",
-    "Loma",
     "NEIL FRANCES",
     "RIO KOSTA",
     "Rhye",
@@ -119,10 +119,10 @@ export const VENN_DATA = {
   "counts": {
     "S_only": 23,
     "M_only": 17,
-    "L_only": 27,
+    "L_only": 26,
     "SM": 12,
-    "SL": 2,
-    "ML": 8,
-    "ALL": 13
+    "SL": 3,
+    "ML": 9,
+    "ALL": 12
   }
 };
