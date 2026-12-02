@@ -3,15 +3,13 @@ export const VENN_DATA = {
   "S_only": [
     "Arc De Soleil",
     "Blanco White",
-    "Bonobo",
-    "DOPE LEMON",
+    "Charlie Cunningham",
     "Daniel Stark",
     "Fink",
     "Golf Trip",
+    "Honahlei",
     "Kowloon",
     "Kraak & Smaak",
-    "Marlon Funaki",
-    "Martin Roth",
     "Matt Storm",
     "Momoko Gill",
     "Mynolia",
@@ -20,8 +18,9 @@ export const VENN_DATA = {
     "Patrick Watson",
     "RY X",
     "SAULT",
-    "Session Victim",
     "The Cinematic Orchestra",
+    "Thomas Azier",
+    "Tora",
     "Vega Trails",
     "Vraell"
   ],
@@ -39,10 +38,12 @@ export const VENN_DATA = {
     "Leon Bridges",
     "Lou Ella",
     "Marc Rebillet",
+    "Michael Kiwanuka",
     "Paris Pick",
     "Procol Harum",
     "Shob",
-    "Sir Simon Rattle"
+    "Sir Simon Rattle",
+    "Snazzy"
   ],
   "L_only": [
     "AMANZI",
@@ -78,28 +79,23 @@ export const VENN_DATA = {
     "Junger Kammerchor Rhein-Neckar",
     "Martin Kohlstedt",
     "Massive Attack",
-    "Michael Kiwanuka",
     "Okvsho",
     "Olive Jones",
     "Pale Jay",
-    "Snazzy",
     "Tony Bennett",
     "Vicky Sometani"
   ],
   "SL": [
     "Max Richter",
-    "Orchestra of the Age of Enlightenment",
-    "Parcels"
+    "Parcels",
+    "Tal Arditi"
   ],
   "ML": [
     "Ava Joe",
     "Collegium Vocale Gent",
     "Dojo Cuts",
     "Loma",
-    "Martin Luke Brown",
-    "Nick Mulvey",
     "Radiohead",
-    "Tal Arditi",
     "Víkingur Ólafsson"
   ],
   "ALL": [
@@ -109,7 +105,10 @@ export const VENN_DATA = {
     "Hania Rani",
     "Jungle",
     "LEISURE",
+    "Martin Luke Brown",
     "NEIL FRANCES",
+    "Nick Mulvey",
+    "Orchestra of the Age of Enlightenment",
     "RIO KOSTA",
     "Rhye",
     "Robert Simpson",
@@ -117,12 +116,12 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 23,
-    "M_only": 17,
+    "S_only": 22,
+    "M_only": 19,
     "L_only": 26,
-    "SM": 12,
+    "SM": 10,
     "SL": 3,
-    "ML": 9,
-    "ALL": 12
+    "ML": 6,
+    "ALL": 15
   }
 };

@@ -1,5 +1,28 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 198,
+    "fetched_at": "2026-12-02T00:44:41.529974+00:00",
+    "new_artists": 2,
+    "new_tracks": 0,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261202_004439.json",
+    "artists": [
+      {
+        "id": "6AE7CSJUwDMnTXV4yKVLLv",
+        "name": "Thomas Azier",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebfa716901443b8c4a40030f9b",
+        "genres": []
+      },
+      {
+        "id": "7KGI0OwY8iAL5rI5p47YyK",
+        "name": "Tora",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb2a573ec274560c1803471cea",
+        "genres": []
+      }
+    ],
+    "tracks": []
+  },
+  {
     "id": 197,
     "fetched_at": "2026-11-30T17:50:31.478900+00:00",
     "new_artists": 3,
