@@ -13,6 +13,7 @@ export const VENN_DATA = {
     "Matt Storm",
     "Momoko Gill",
     "Mynolia",
+    "Niklas Paschburg",
     "NoMBe",
     "Olympia Vitalis",
     "Patrick Watson",
@@ -95,6 +96,7 @@ export const VENN_DATA = {
     "Collegium Vocale Gent",
     "Dojo Cuts",
     "Loma",
+    "Martin Luke Brown",
     "Radiohead",
     "Víkingur Ólafsson"
   ],
@@ -105,7 +107,6 @@ export const VENN_DATA = {
     "Hania Rani",
     "Jungle",
     "LEISURE",
-    "Martin Luke Brown",
     "NEIL FRANCES",
     "Nick Mulvey",
     "Orchestra of the Age of Enlightenment",
@@ -116,12 +117,12 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 22,
+    "S_only": 23,
     "M_only": 19,
     "L_only": 26,
     "SM": 10,
     "SL": 3,
-    "ML": 6,
-    "ALL": 15
+    "ML": 7,
+    "ALL": 14
   }
 };

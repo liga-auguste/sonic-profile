@@ -1,5 +1,22 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 199,
+    "fetched_at": "2026-12-03T05:55:24.529363+00:00",
+    "new_artists": 1,
+    "new_tracks": 0,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261203_055521.json",
+    "artists": [
+      {
+        "id": "4dTw5svKFBPnfijbi3H9eI",
+        "name": "Niklas Paschburg",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb3603b36af3115f394478e1f8",
+        "genres": []
+      }
+    ],
+    "tracks": []
+  },
+  {
     "id": 198,
     "fetched_at": "2026-12-02T00:44:41.529974+00:00",
     "new_artists": 2,
