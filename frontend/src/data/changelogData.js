@@ -1,5 +1,22 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 200,
+    "fetched_at": "2026-12-04T06:35:41.478453+00:00",
+    "new_artists": 0,
+    "new_tracks": 1,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261204_063538.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "06Pi3BCsw9DHumd5UUpzmy",
+        "name": "Diamonds - Remix",
+        "artist": "LEISURE, DAWSON",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02cfac4cd8b02dcabc7a694701"
+      }
+    ]
+  },
+  {
     "id": 199,
     "fetched_at": "2026-12-03T05:55:24.529363+00:00",
     "new_artists": 1,
