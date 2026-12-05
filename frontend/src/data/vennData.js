@@ -10,23 +10,21 @@ export const VENN_DATA = {
     "Honahlei",
     "Kowloon",
     "Kraak & Smaak",
+    "Laura Misch",
+    "Maribou State",
     "Matt Storm",
-    "Momoko Gill",
     "Mynolia",
-    "Niklas Paschburg",
     "NoMBe",
     "Olympia Vitalis",
     "Patrick Watson",
     "RY X",
+    "Re:um",
     "SAULT",
     "The Cinematic Orchestra",
     "Thomas Azier",
-    "Tora",
-    "Vega Trails",
-    "Vraell"
+    "Tora"
   ],
   "M_only": [
-    "Andrew Bird",
     "Arleen Auger",
     "Buena Vista Social Club",
     "Caoilfhionn Rose",
@@ -40,6 +38,7 @@ export const VENN_DATA = {
     "Lou Ella",
     "Marc Rebillet",
     "Michael Kiwanuka",
+    "Okvsho",
     "Paris Pick",
     "Procol Harum",
     "Shob",
@@ -47,14 +46,12 @@ export const VENN_DATA = {
     "Snazzy"
   ],
   "L_only": [
-    "AMANZI",
     "AURORA",
     "Amsterdam Baroque Orchestra",
     "Angelo De Augustine",
     "Bill Laurance",
     "Billie Eilish",
     "Chris Staples",
-    "Deichkind",
     "Dekker",
     "Flyte",
     "Gester Martin",
@@ -80,7 +77,6 @@ export const VENN_DATA = {
     "Junger Kammerchor Rhein-Neckar",
     "Martin Kohlstedt",
     "Massive Attack",
-    "Okvsho",
     "Olive Jones",
     "Pale Jay",
     "Tony Bennett",
@@ -88,26 +84,28 @@ export const VENN_DATA = {
   ],
   "SL": [
     "Max Richter",
+    "NEIL FRANCES",
     "Parcels",
     "Tal Arditi"
   ],
   "ML": [
+    "Andrew Bird",
     "Ava Joe",
     "Collegium Vocale Gent",
     "Dojo Cuts",
     "Loma",
-    "Martin Luke Brown",
     "Radiohead",
     "Víkingur Ólafsson"
   ],
   "ALL": [
     "Coldplay",
     "Common Saints",
+    "Deichkind",
     "Felix Rösch",
     "Hania Rani",
     "Jungle",
     "LEISURE",
-    "NEIL FRANCES",
+    "Martin Luke Brown",
     "Nick Mulvey",
     "Orchestra of the Age of Enlightenment",
     "RIO KOSTA",
@@ -117,12 +115,12 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 23,
+    "S_only": 22,
     "M_only": 19,
-    "L_only": 26,
-    "SM": 10,
-    "SL": 3,
+    "L_only": 24,
+    "SM": 9,
+    "SL": 4,
     "ML": 7,
-    "ALL": 14
+    "ALL": 15
   }
 };

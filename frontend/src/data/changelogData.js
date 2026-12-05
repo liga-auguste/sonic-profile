@@ -1,5 +1,46 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 201,
+    "fetched_at": "2026-12-05T14:55:56.806932+00:00",
+    "new_artists": 0,
+    "new_tracks": 5,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261205_145554.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "3BrpSCZgeEQVggDix3aVGF",
+        "name": "Sundown - Remix",
+        "artist": "LEISURE, Bay Ledges",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02cfac4cd8b02dcabc7a694701"
+      },
+      {
+        "id": "6gTr14ekONIu6xvLlZEGH9",
+        "name": "Ride It Out - Remix",
+        "artist": "LEISURE, Poolside",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e023ccd55bd8e3b12fef47f4fae"
+      },
+      {
+        "id": "3hj7IjtBOcUjwWJOtoSZK1",
+        "name": "One in a Million - Remix",
+        "artist": "LEISURE, Tell",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02cfac4cd8b02dcabc7a694701"
+      },
+      {
+        "id": "40UlFC0dIxv7lAEJaPZLnm",
+        "name": "Alone in Kyoto",
+        "artist": "Air",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e026400fab74f28e90759ac8815"
+      },
+      {
+        "id": "1sFWfr069nPs11fjtYhFwG",
+        "name": "Magical Thinking - Bell Choir Version",
+        "artist": "Andrew Bird",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02fee408415147b9c30206ce09"
+      }
+    ]
+  },
+  {
     "id": 200,
     "fetched_at": "2026-12-04T06:35:41.478453+00:00",
     "new_artists": 0,
