@@ -3,6 +3,7 @@ export const VENN_DATA = {
   "S_only": [
     "Arc De Soleil",
     "Blanco White",
+    "Bonobo",
     "Charlie Cunningham",
     "Daniel Stark",
     "Fink",
@@ -93,6 +94,7 @@ export const VENN_DATA = {
     "Ava Joe",
     "Collegium Vocale Gent",
     "Dojo Cuts",
+    "Hania Rani",
     "Loma",
     "Radiohead",
     "Víkingur Ólafsson"
@@ -102,7 +104,6 @@ export const VENN_DATA = {
     "Common Saints",
     "Deichkind",
     "Felix Rösch",
-    "Hania Rani",
     "Jungle",
     "LEISURE",
     "Martin Luke Brown",
@@ -115,12 +116,12 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 22,
+    "S_only": 23,
     "M_only": 19,
     "L_only": 24,
     "SM": 9,
     "SL": 4,
-    "ML": 7,
-    "ALL": 15
+    "ML": 8,
+    "ALL": 14
   }
 };
