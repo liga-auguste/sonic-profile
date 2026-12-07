@@ -3,8 +3,8 @@ export const VENN_DATA = {
   "S_only": [
     "Arc De Soleil",
     "Blanco White",
-    "Bonobo",
     "Charlie Cunningham",
+    "DOPE LEMON",
     "Daniel Stark",
     "Fink",
     "Golf Trip",
@@ -43,8 +43,7 @@ export const VENN_DATA = {
     "Paris Pick",
     "Procol Harum",
     "Shob",
-    "Sir Simon Rattle",
-    "Snazzy"
+    "Sir Simon Rattle"
   ],
   "L_only": [
     "AURORA",
@@ -63,6 +62,7 @@ export const VENN_DATA = {
     "Leif Vollebekk",
     "London Grammar",
     "London Symphony Orchestra",
+    "Max Richter",
     "Monteverdi Choir",
     "Octave Lissner",
     "Ola Gjeilo",
@@ -80,11 +80,11 @@ export const VENN_DATA = {
     "Massive Attack",
     "Olive Jones",
     "Pale Jay",
+    "Snazzy",
     "Tony Bennett",
     "Vicky Sometani"
   ],
   "SL": [
-    "Max Richter",
     "NEIL FRANCES",
     "Parcels",
     "Tal Arditi"
@@ -117,10 +117,10 @@ export const VENN_DATA = {
   ],
   "counts": {
     "S_only": 23,
-    "M_only": 19,
-    "L_only": 24,
-    "SM": 9,
-    "SL": 4,
+    "M_only": 18,
+    "L_only": 25,
+    "SM": 10,
+    "SL": 3,
     "ML": 8,
     "ALL": 14
   }

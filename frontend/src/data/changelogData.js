@@ -1,5 +1,28 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 203,
+    "fetched_at": "2026-12-07T17:55:27.256610+00:00",
+    "new_artists": 0,
+    "new_tracks": 2,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261207_175524.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "3xSalR86OuIuvSoDVHYSvq",
+        "name": "Ein deutsches Requiem, Op. 45: V. Ihr habt nun Traurigkeit - Langsam",
+        "artist": "Johannes Brahms, Junger Kammerchor Rhein-Neckar, Judith Wiesebrock, Junge Kammerphilharmonie Rhein-Neckar, Thomas Kalb",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02271e6325209747c047839262"
+      },
+      {
+        "id": "4iGdbydoPDvUHjdbygpG3X",
+        "name": "Ein deutsches Requiem, Op. 45: VII. Selig sind die Toten - Feierlich",
+        "artist": "Johannes Brahms, Junger Kammerchor Rhein-Neckar, Junge Kammerphilharmonie Rhein-Neckar, Thomas Kalb",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02271e6325209747c047839262"
+      }
+    ]
+  },
+  {
     "id": 202,
     "fetched_at": "2026-12-06T14:54:23.672479+00:00",
     "new_artists": 0,
