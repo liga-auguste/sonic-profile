@@ -1,5 +1,35 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 204,
+    "fetched_at": "2026-12-08T17:27:56.556779+00:00",
+    "new_artists": 1,
+    "new_tracks": 2,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261208_172753.json",
+    "artists": [
+      {
+        "id": "09s6bLEw45wioK9ytf3nsA",
+        "name": "Westerman",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb389a41d3e5275da4998e089a",
+        "genres": []
+      }
+    ],
+    "tracks": [
+      {
+        "id": "4fhcRzZDt3IXrdl2YzbXxl",
+        "name": "Ein deutsches Requiem, Op. 45: VI. Denn wir haben hie keine bleibende Statt - Andante",
+        "artist": "Johannes Brahms, Junger Kammerchor Rhein-Neckar, Jan-Ole Lingsch, Junge Kammerphilharmonie Rhein-Neckar, Thomas Kalb",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02271e6325209747c047839262"
+      },
+      {
+        "id": "5cBeYTPwgbGXw6cZtGzIc3",
+        "name": "Silencio",
+        "artist": "Patrick Watson, November Ultra",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02788a066bbc0f3f08ce19ed71"
+      }
+    ]
+  },
+  {
     "id": 203,
     "fetched_at": "2026-12-07T17:55:27.256610+00:00",
     "new_artists": 0,

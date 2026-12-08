@@ -5,14 +5,13 @@ export const VENN_DATA = {
     "Blanco White",
     "Charlie Cunningham",
     "DOPE LEMON",
-    "Daniel Stark",
     "Fink",
     "Golf Trip",
     "Honahlei",
+    "Jalen Ngonda",
     "Kowloon",
     "Kraak & Smaak",
-    "Laura Misch",
-    "Maribou State",
+    "Lucy Rose",
     "Matt Storm",
     "Mynolia",
     "NoMBe",
@@ -23,7 +22,8 @@ export const VENN_DATA = {
     "SAULT",
     "The Cinematic Orchestra",
     "Thomas Azier",
-    "Tora"
+    "Tora",
+    "Westerman"
   ],
   "M_only": [
     "Arleen Auger",
@@ -38,6 +38,7 @@ export const VENN_DATA = {
     "Leon Bridges",
     "Lou Ella",
     "Marc Rebillet",
+    "Matthew Halsall",
     "Michael Kiwanuka",
     "Okvsho",
     "Paris Pick",
@@ -59,7 +60,6 @@ export const VENN_DATA = {
     "Jasmine Myra",
     "John Rutter",
     "Lambert",
-    "Leif Vollebekk",
     "London Grammar",
     "London Symphony Orchestra",
     "Max Richter",
@@ -74,7 +74,6 @@ export const VENN_DATA = {
   ],
   "SM": [
     "Gotts Street Park",
-    "Jalen Ngonda",
     "Junger Kammerchor Rhein-Neckar",
     "Martin Kohlstedt",
     "Massive Attack",
@@ -85,7 +84,8 @@ export const VENN_DATA = {
     "Vicky Sometani"
   ],
   "SL": [
-    "NEIL FRANCES",
+    "Leif Vollebekk",
+    "Nick Mulvey",
     "Parcels",
     "Tal Arditi"
   ],
@@ -107,7 +107,7 @@ export const VENN_DATA = {
     "Jungle",
     "LEISURE",
     "Martin Luke Brown",
-    "Nick Mulvey",
+    "NEIL FRANCES",
     "Orchestra of the Age of Enlightenment",
     "RIO KOSTA",
     "Rhye",
@@ -117,10 +117,10 @@ export const VENN_DATA = {
   ],
   "counts": {
     "S_only": 23,
-    "M_only": 18,
-    "L_only": 25,
-    "SM": 10,
-    "SL": 3,
+    "M_only": 19,
+    "L_only": 24,
+    "SM": 9,
+    "SL": 4,
     "ML": 8,
     "ALL": 14
   }
