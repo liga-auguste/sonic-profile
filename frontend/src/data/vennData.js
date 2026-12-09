@@ -2,6 +2,7 @@
 export const VENN_DATA = {
   "S_only": [
     "Arc De Soleil",
+    "Black Sea Dahu",
     "Blanco White",
     "Charlie Cunningham",
     "DOPE LEMON",
@@ -11,7 +12,6 @@ export const VENN_DATA = {
     "Jalen Ngonda",
     "Kowloon",
     "Kraak & Smaak",
-    "Lucy Rose",
     "Matt Storm",
     "Mynolia",
     "NoMBe",
