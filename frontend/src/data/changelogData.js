@@ -1,5 +1,22 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 206,
+    "fetched_at": "2026-12-10T21:38:38.264913+00:00",
+    "new_artists": 0,
+    "new_tracks": 1,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261210_213835.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "2ayngoXdpW6oXao8OLZTW4",
+        "name": "Delle Am Helm",
+        "artist": "Deichkind, Roger Rekless",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02ae5dfa3cf2882a1a10834efa"
+      }
+    ]
+  },
+  {
     "id": 205,
     "fetched_at": "2026-12-09T19:43:00.066328+00:00",
     "new_artists": 0,

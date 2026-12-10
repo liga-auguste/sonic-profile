@@ -5,8 +5,8 @@ export const VENN_DATA = {
     "Black Sea Dahu",
     "Blanco White",
     "Charlie Cunningham",
-    "DOPE LEMON",
     "Fink",
+    "Geoffroy",
     "Golf Trip",
     "Honahlei",
     "Jalen Ngonda",
@@ -14,8 +14,7 @@ export const VENN_DATA = {
     "Kraak & Smaak",
     "Matt Storm",
     "Mynolia",
-    "NoMBe",
-    "Olympia Vitalis",
+    "Pale Jay",
     "Patrick Watson",
     "RY X",
     "Re:um",
@@ -34,7 +33,6 @@ export const VENN_DATA = {
     "GeeJay",
     "Gidon Kremer",
     "JONES",
-    "Jordan Rakei",
     "Leon Bridges",
     "Lou Ella",
     "Marc Rebillet",
@@ -53,7 +51,6 @@ export const VENN_DATA = {
     "Bill Laurance",
     "Billie Eilish",
     "Chris Staples",
-    "Dekker",
     "Flyte",
     "Gester Martin",
     "Gizmo Varillas",
@@ -74,16 +71,18 @@ export const VENN_DATA = {
   ],
   "SM": [
     "Gotts Street Park",
+    "Jordan Rakei",
     "Junger Kammerchor Rhein-Neckar",
     "Martin Kohlstedt",
     "Massive Attack",
     "Olive Jones",
-    "Pale Jay",
+    "Olympia Vitalis",
     "Snazzy",
     "Tony Bennett",
     "Vicky Sometani"
   ],
   "SL": [
+    "Dekker",
     "Leif Vollebekk",
     "Nick Mulvey",
     "Parcels",
@@ -92,6 +91,7 @@ export const VENN_DATA = {
   "ML": [
     "Andrew Bird",
     "Ava Joe",
+    "Coldplay",
     "Collegium Vocale Gent",
     "Dojo Cuts",
     "Hania Rani",
@@ -100,7 +100,6 @@ export const VENN_DATA = {
     "Víkingur Ólafsson"
   ],
   "ALL": [
-    "Coldplay",
     "Common Saints",
     "Deichkind",
     "Felix Rösch",
@@ -116,12 +115,12 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 23,
-    "M_only": 19,
-    "L_only": 24,
-    "SM": 9,
-    "SL": 4,
-    "ML": 8,
-    "ALL": 14
+    "S_only": 22,
+    "M_only": 18,
+    "L_only": 23,
+    "SM": 10,
+    "SL": 5,
+    "ML": 9,
+    "ALL": 13
   }
 };
