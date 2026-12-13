@@ -5,34 +5,36 @@ export const VENN_DATA = {
     "Black Sea Dahu",
     "Blanco White",
     "Charlie Cunningham",
+    "DOPE LEMON",
+    "Elder Island",
     "Fink",
     "Geoffroy",
-    "Golf Trip",
+    "Hermanos Gutiérrez",
     "Honahlei",
     "Jalen Ngonda",
-    "Kowloon",
-    "Kraak & Smaak",
     "Matt Storm",
     "Mynolia",
+    "Paavo Järvi",
     "Pale Jay",
     "Patrick Watson",
     "RY X",
     "Re:um",
-    "SAULT",
     "The Cinematic Orchestra",
     "Thomas Azier",
     "Tora",
-    "Westerman"
+    "Westerman",
+    "Σtella"
   ],
   "M_only": [
     "Arleen Auger",
     "Buena Vista Social Club",
-    "Caoilfhionn Rose",
     "Chip Wickham",
     "Chloé Antoniotti",
     "GeeJay",
     "Gidon Kremer",
     "JONES",
+    "Jordan Rakei",
+    "Junger Kammerchor Rhein-Neckar",
     "Leon Bridges",
     "Lou Ella",
     "Marc Rebillet",
@@ -65,14 +67,14 @@ export const VENN_DATA = {
     "Ola Gjeilo",
     "Olivia Dean",
     "Ottorino Respighi",
+    "Parcels",
     "Rikas",
     "Sufjan Stevens",
     "The Smile"
   ],
   "SM": [
+    "Caoilfhionn Rose",
     "Gotts Street Park",
-    "Jordan Rakei",
-    "Junger Kammerchor Rhein-Neckar",
     "Martin Kohlstedt",
     "Massive Attack",
     "Olive Jones",
@@ -85,7 +87,6 @@ export const VENN_DATA = {
     "Dekker",
     "Leif Vollebekk",
     "Nick Mulvey",
-    "Parcels",
     "Tal Arditi"
   ],
   "ML": [
@@ -97,6 +98,7 @@ export const VENN_DATA = {
     "Hania Rani",
     "Loma",
     "Radiohead",
+    "Robert Simpson",
     "Víkingur Ólafsson"
   ],
   "ALL": [
@@ -110,17 +112,16 @@ export const VENN_DATA = {
     "Orchestra of the Age of Enlightenment",
     "RIO KOSTA",
     "Rhye",
-    "Robert Simpson",
     "Tom Misch",
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 22,
-    "M_only": 18,
-    "L_only": 23,
-    "SM": 10,
-    "SL": 5,
-    "ML": 9,
-    "ALL": 13
+    "S_only": 23,
+    "M_only": 19,
+    "L_only": 24,
+    "SM": 9,
+    "SL": 4,
+    "ML": 10,
+    "ALL": 12
   }
 };

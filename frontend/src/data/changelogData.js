@@ -1,5 +1,53 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 209,
+    "fetched_at": "2026-12-13T20:37:55.343806+00:00",
+    "new_artists": 1,
+    "new_tracks": 5,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261213_203751.json",
+    "artists": [
+      {
+        "id": "3V9McxlPI0G2RmkU0DhYGO",
+        "name": "Paavo Järvi",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb95fa6d9b5c26a7c6d202b515",
+        "genres": []
+      }
+    ],
+    "tracks": [
+      {
+        "id": "1PzWE6FRyQzyUIQ60DSceN",
+        "name": "Arbeit nervt",
+        "artist": "Deichkind",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02597b3f45a9d22970f1dfc5cf"
+      },
+      {
+        "id": "35VN6nIXJaJzOIeRzjOMkT",
+        "name": "Burning Temptation",
+        "artist": "Jalen Ngonda",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e026cc735f0ee718f70c785b79f"
+      },
+      {
+        "id": "489E9FsrCnbYyzZP2xULZg",
+        "name": "Spend More Time With Your Friends",
+        "artist": "Pale Jay",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0216a34e3f0a6cb9c84f643660"
+      },
+      {
+        "id": "77IdeFGMateyQrYJ60kQLY",
+        "name": "A Slow Undo",
+        "artist": "Felix Rösch",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e023ed385984f09e12241edf8e8"
+      },
+      {
+        "id": "0ylihv6IaymIWQQ54HOBRH",
+        "name": "Merkste Selber",
+        "artist": "Deichkind",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02ae5dfa3cf2882a1a10834efa"
+      }
+    ]
+  },
+  {
     "id": 208,
     "fetched_at": "2026-12-12T21:17:34.246548+00:00",
     "new_artists": 0,
