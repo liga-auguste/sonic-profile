@@ -1,5 +1,47 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 210,
+    "fetched_at": "2026-12-14T23:56:13.588100+00:00",
+    "new_artists": 1,
+    "new_tracks": 4,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261214_235610.json",
+    "artists": [
+      {
+        "id": "7mnuMLgvXdCWzyB4sQCG7k",
+        "name": "TWO LANES",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebe757807861d6774353682e21",
+        "genres": []
+      }
+    ],
+    "tracks": [
+      {
+        "id": "5xgPxmdbYMOlwMv51udWPe",
+        "name": "We Didn't Know",
+        "artist": "Felix Rösch, Echo Collective",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e023ed385984f09e12241edf8e8"
+      },
+      {
+        "id": "1tWCfPEtjRIgj7j92acVTl",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 1. Chor. Magnificat anima mea Dominum",
+        "artist": "Carl Philipp Emanuel Bach, RIAS Kammerchor, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      },
+      {
+        "id": "2A5QWwjDnJYIfn96ESNI1E",
+        "name": "Black & Blue",
+        "artist": "Vicky Sometani",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02406d3138c93235ca4ba1ed11"
+      },
+      {
+        "id": "2DKQuB4oEWtGbg0dfFmNJE",
+        "name": "Symphony No. 1 in D Major, D. 82 I. Adagio - Allegro vivace",
+        "artist": "Franz Schubert, Paavo Järvi, The Deutsche Kammerphilharmonie Bremen",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02adaf97fe496395006a3ad14f"
+      }
+    ]
+  },
+  {
     "id": 209,
     "fetched_at": "2026-12-13T20:37:55.343806+00:00",
     "new_artists": 1,

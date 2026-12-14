@@ -1,7 +1,6 @@
 // Where artists live in time — Venn-style overlap data
 export const VENN_DATA = {
   "S_only": [
-    "Arc De Soleil",
     "Black Sea Dahu",
     "Blanco White",
     "Charlie Cunningham",
@@ -11,14 +10,13 @@ export const VENN_DATA = {
     "Geoffroy",
     "Hermanos Gutiérrez",
     "Honahlei",
-    "Jalen Ngonda",
     "Matt Storm",
     "Mynolia",
-    "Paavo Järvi",
     "Pale Jay",
     "Patrick Watson",
     "RY X",
     "Re:um",
+    "TWO LANES",
     "The Cinematic Orchestra",
     "Thomas Azier",
     "Tora",
@@ -29,8 +27,6 @@ export const VENN_DATA = {
     "Arleen Auger",
     "Buena Vista Social Club",
     "Chip Wickham",
-    "Chloé Antoniotti",
-    "GeeJay",
     "Gidon Kremer",
     "JONES",
     "Jordan Rakei",
@@ -74,11 +70,13 @@ export const VENN_DATA = {
   ],
   "SM": [
     "Caoilfhionn Rose",
+    "Chloé Antoniotti",
     "Gotts Street Park",
     "Martin Kohlstedt",
     "Massive Attack",
     "Olive Jones",
     "Olympia Vitalis",
+    "Paavo Järvi",
     "Snazzy",
     "Tony Bennett",
     "Vicky Sometani"
@@ -116,10 +114,10 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 23,
-    "M_only": 19,
+    "S_only": 21,
+    "M_only": 17,
     "L_only": 24,
-    "SM": 9,
+    "SM": 11,
     "SL": 4,
     "ML": 10,
     "ALL": 12
