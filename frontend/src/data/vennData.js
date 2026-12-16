@@ -2,17 +2,12 @@
 export const VENN_DATA = {
   "S_only": [
     "Black Sea Dahu",
-    "Blanco White",
     "Charlie Cunningham",
     "DOPE LEMON",
     "Elder Island",
-    "Fink",
     "Geoffroy",
-    "Hermanos Gutiérrez",
+    "Gotts Street Park",
     "Honahlei",
-    "Matt Storm",
-    "Mynolia",
-    "Pale Jay",
     "Patrick Watson",
     "RY X",
     "Re:um",
@@ -27,6 +22,7 @@ export const VENN_DATA = {
     "Arleen Auger",
     "Buena Vista Social Club",
     "Chip Wickham",
+    "GeeJay",
     "Gidon Kremer",
     "JONES",
     "Jordan Rakei",
@@ -36,9 +32,7 @@ export const VENN_DATA = {
     "Marc Rebillet",
     "Matthew Halsall",
     "Michael Kiwanuka",
-    "Okvsho",
     "Paris Pick",
-    "Procol Harum",
     "Shob",
     "Sir Simon Rattle"
   ],
@@ -49,6 +43,7 @@ export const VENN_DATA = {
     "Bill Laurance",
     "Billie Eilish",
     "Chris Staples",
+    "Dojo Cuts",
     "Flyte",
     "Gester Martin",
     "Gizmo Varillas",
@@ -69,14 +64,17 @@ export const VENN_DATA = {
     "The Smile"
   ],
   "SM": [
+    "Blanco White",
     "Caoilfhionn Rose",
     "Chloé Antoniotti",
-    "Gotts Street Park",
+    "Fink",
     "Martin Kohlstedt",
     "Massive Attack",
+    "Mynolia",
     "Olive Jones",
     "Olympia Vitalis",
     "Paavo Järvi",
+    "Pale Jay",
     "Snazzy",
     "Tony Bennett",
     "Vicky Sometani"
@@ -85,14 +83,14 @@ export const VENN_DATA = {
     "Dekker",
     "Leif Vollebekk",
     "Nick Mulvey",
-    "Tal Arditi"
+    "Tal Arditi",
+    "Tom Misch"
   ],
   "ML": [
     "Andrew Bird",
     "Ava Joe",
     "Coldplay",
     "Collegium Vocale Gent",
-    "Dojo Cuts",
     "Hania Rani",
     "Loma",
     "Radiohead",
@@ -110,16 +108,15 @@ export const VENN_DATA = {
     "Orchestra of the Age of Enlightenment",
     "RIO KOSTA",
     "Rhye",
-    "Tom Misch",
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 21,
-    "M_only": 17,
-    "L_only": 24,
-    "SM": 11,
-    "SL": 4,
-    "ML": 10,
-    "ALL": 12
+    "S_only": 16,
+    "M_only": 16,
+    "L_only": 25,
+    "SM": 14,
+    "SL": 5,
+    "ML": 9,
+    "ALL": 11
   }
 };

@@ -1,5 +1,28 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 211,
+    "fetched_at": "2026-12-16T01:45:09.757671+00:00",
+    "new_artists": 0,
+    "new_tracks": 2,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261216_014506.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "7rIpPHX93ixAu6KvRD0ynt",
+        "name": "Playground Heartache",
+        "artist": "Felix Rösch",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e023ed385984f09e12241edf8e8"
+      },
+      {
+        "id": "0op3RkwE3XH8NeVjxosA6g",
+        "name": "Für Lea",
+        "artist": "Felix Rösch",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e023ed385984f09e12241edf8e8"
+      }
+    ]
+  },
+  {
     "id": 210,
     "fetched_at": "2026-12-14T23:56:13.588100+00:00",
     "new_artists": 1,
