@@ -25,7 +25,6 @@ export const VENN_DATA = {
     "GeeJay",
     "Gidon Kremer",
     "JONES",
-    "Jordan Rakei",
     "Junger Kammerchor Rhein-Neckar",
     "Leon Bridges",
     "Lou Ella",
@@ -68,6 +67,7 @@ export const VENN_DATA = {
     "Caoilfhionn Rose",
     "Chloé Antoniotti",
     "Fink",
+    "Jordan Rakei",
     "Martin Kohlstedt",
     "Massive Attack",
     "Mynolia",
@@ -112,9 +112,9 @@ export const VENN_DATA = {
   ],
   "counts": {
     "S_only": 16,
-    "M_only": 16,
+    "M_only": 15,
     "L_only": 25,
-    "SM": 14,
+    "SM": 15,
     "SL": 5,
     "ML": 9,
     "ALL": 11
