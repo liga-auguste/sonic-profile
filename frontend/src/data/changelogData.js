@@ -1,5 +1,59 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 214,
+    "fetched_at": "2026-12-18T11:47:00.429925+00:00",
+    "new_artists": 1,
+    "new_tracks": 6,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261218_114656.json",
+    "artists": [
+      {
+        "id": "2UVXU77knJMYOM6Avvw6Yx",
+        "name": "RIAS Kammerchor",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb9267947110989fbd3fc70e90",
+        "genres": []
+      }
+    ],
+    "tracks": [
+      {
+        "id": "3XfUmCnlVZvvYNoUpn7tqA",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 3. Arie. Quia fecit mihi magna (T)",
+        "artist": "Carl Philipp Emanuel Bach, Lothar Odinius, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      },
+      {
+        "id": "6S3sNp9DlFu7fNPwCqJsJ1",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 4. Chor. Et misericordia eius",
+        "artist": "Carl Philipp Emanuel Bach, RIAS Kammerchor, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      },
+      {
+        "id": "6fvwIA4jaGQoeNVkw8qfwo",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 5. Arie. Fecit potentiam in bracchio suo (B)",
+        "artist": "Carl Philipp Emanuel Bach, Markus Eiche, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      },
+      {
+        "id": "3gGsKF599dGZh11RLYoUQb",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 2. Arie. Quia respexit humilitatem (S)",
+        "artist": "Carl Philipp Emanuel Bach, Elizabeth Watts, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      },
+      {
+        "id": "1mJA4txl5WPYDvnys0kExB",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 6. Duett. Deposuit potentes de sede (A, T)",
+        "artist": "Carl Philipp Emanuel Bach, Wiebke Lehmkuhl, Lothar Odinius, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      },
+      {
+        "id": "4USISU6XWGzE2J0aYdnBLY",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 7. Arie. Suscepit Israel puerum suum (A)",
+        "artist": "Carl Philipp Emanuel Bach, Wiebke Lehmkuhl, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      }
+    ]
+  },
+  {
     "id": 213,
     "fetched_at": "2026-12-17T12:05:52.996983+00:00",
     "new_artists": 0,

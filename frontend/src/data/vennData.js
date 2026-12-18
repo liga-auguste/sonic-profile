@@ -9,6 +9,7 @@ export const VENN_DATA = {
     "Gotts Street Park",
     "Honahlei",
     "Patrick Watson",
+    "RIAS Kammerchor",
     "RY X",
     "Re:um",
     "TWO LANES",
@@ -111,7 +112,7 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 16,
+    "S_only": 17,
     "M_only": 15,
     "L_only": 25,
     "SM": 15,
