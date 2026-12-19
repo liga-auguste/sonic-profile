@@ -1,5 +1,29 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 215,
+    "fetched_at": "2026-12-19T11:14:41.442246+00:00",
+    "new_artists": 1,
+    "new_tracks": 1,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261219_111436.json",
+    "artists": [
+      {
+        "id": "2lqfQz54rl5cbkhEgUefAE",
+        "name": "Wiebke Lehmkuhl",
+        "image": "https://i.scdn.co/image/ab67616d00001e020321b3c3de4534316f4e60dd",
+        "genres": []
+      }
+    ],
+    "tracks": [
+      {
+        "id": "0X6u0LloVdzZvaUVFX5L3S",
+        "name": "Sinfonie D-Dur, Wq. 183: Sinfonie D-Dur, Wq. 183: I. Allegro di molto",
+        "artist": "Carl Philipp Emanuel Bach, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      }
+    ]
+  },
+  {
     "id": 214,
     "fetched_at": "2026-12-18T11:47:00.429925+00:00",
     "new_artists": 1,

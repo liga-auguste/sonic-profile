@@ -2,6 +2,7 @@
 export const VENN_DATA = {
   "S_only": [
     "Black Sea Dahu",
+    "Blanco White",
     "Charlie Cunningham",
     "DOPE LEMON",
     "Elder Island",
@@ -9,7 +10,6 @@ export const VENN_DATA = {
     "Gotts Street Park",
     "Honahlei",
     "Patrick Watson",
-    "RIAS Kammerchor",
     "RY X",
     "Re:um",
     "TWO LANES",
@@ -17,6 +17,7 @@ export const VENN_DATA = {
     "Thomas Azier",
     "Tora",
     "Westerman",
+    "Wiebke Lehmkuhl",
     "Σtella"
   ],
   "M_only": [
@@ -64,7 +65,6 @@ export const VENN_DATA = {
     "The Smile"
   ],
   "SM": [
-    "Blanco White",
     "Caoilfhionn Rose",
     "Chloé Antoniotti",
     "Fink",
@@ -76,6 +76,7 @@ export const VENN_DATA = {
     "Olympia Vitalis",
     "Paavo Järvi",
     "Pale Jay",
+    "RIAS Kammerchor",
     "Snazzy",
     "Tony Bennett",
     "Vicky Sometani"
@@ -112,7 +113,7 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 17,
+    "S_only": 18,
     "M_only": 15,
     "L_only": 25,
     "SM": 15,
