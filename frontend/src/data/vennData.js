@@ -5,7 +5,6 @@ export const VENN_DATA = {
     "Blanco White",
     "Charlie Cunningham",
     "DOPE LEMON",
-    "Elder Island",
     "Geoffroy",
     "Gotts Street Park",
     "Honahlei",
@@ -113,7 +112,7 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 18,
+    "S_only": 17,
     "M_only": 15,
     "L_only": 25,
     "SM": 15,
