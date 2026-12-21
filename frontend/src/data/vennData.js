@@ -15,6 +15,7 @@ export const VENN_DATA = {
     "The Cinematic Orchestra",
     "Thomas Azier",
     "Tora",
+    "Vetle Nærø",
     "Westerman",
     "Wiebke Lehmkuhl",
     "Σtella"
@@ -34,7 +35,8 @@ export const VENN_DATA = {
     "Michael Kiwanuka",
     "Paris Pick",
     "Shob",
-    "Sir Simon Rattle"
+    "Sir Simon Rattle",
+    "Tony Bennett"
   ],
   "L_only": [
     "AURORA",
@@ -77,7 +79,6 @@ export const VENN_DATA = {
     "Pale Jay",
     "RIAS Kammerchor",
     "Snazzy",
-    "Tony Bennett",
     "Vicky Sometani"
   ],
   "SL": [
@@ -112,10 +113,10 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 17,
-    "M_only": 15,
+    "S_only": 18,
+    "M_only": 16,
     "L_only": 25,
-    "SM": 15,
+    "SM": 14,
     "SL": 5,
     "ML": 9,
     "ALL": 11

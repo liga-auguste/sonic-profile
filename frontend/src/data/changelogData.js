@@ -1,5 +1,22 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 217,
+    "fetched_at": "2026-12-21T13:50:53.799571+00:00",
+    "new_artists": 1,
+    "new_tracks": 0,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261221_135049.json",
+    "artists": [
+      {
+        "id": "1FjMgsUfnOoSWTHuVzAukf",
+        "name": "Vetle Nærø",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebeae93520786d08b9d02403bd",
+        "genres": []
+      }
+    ],
+    "tracks": []
+  },
+  {
     "id": 216,
     "fetched_at": "2026-12-20T11:24:28.858992+00:00",
     "new_artists": 0,
