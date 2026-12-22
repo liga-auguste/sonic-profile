@@ -1,5 +1,29 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 218,
+    "fetched_at": "2026-12-22T13:12:25.204540+00:00",
+    "new_artists": 1,
+    "new_tracks": 1,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261222_131220.json",
+    "artists": [
+      {
+        "id": "7bdwlNOPsycFColkPRlNxY",
+        "name": "Rudolf Buchbinder",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb9e20906fe628ff3a24a1e440",
+        "genres": []
+      }
+    ],
+    "tracks": [
+      {
+        "id": "5h55mqncCjtq2cPylMGBYn",
+        "name": "More Than I Can Dream",
+        "artist": "Jon and Roy",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02bd0234e01af3ea385d66d740"
+      }
+    ]
+  },
+  {
     "id": 217,
     "fetched_at": "2026-12-21T13:50:53.799571+00:00",
     "new_artists": 1,

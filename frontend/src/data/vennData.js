@@ -7,12 +7,13 @@ export const VENN_DATA = {
     "DOPE LEMON",
     "Geoffroy",
     "Gotts Street Park",
+    "Hermanos Gutiérrez",
     "Honahlei",
     "Patrick Watson",
     "RY X",
     "Re:um",
+    "Rudolf Buchbinder",
     "TWO LANES",
-    "The Cinematic Orchestra",
     "Thomas Azier",
     "Tora",
     "Vetle Nærø",
@@ -113,7 +114,7 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 18,
+    "S_only": 19,
     "M_only": 16,
     "L_only": 25,
     "SM": 14,
