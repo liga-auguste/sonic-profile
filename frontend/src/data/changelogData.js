@@ -1,5 +1,28 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 219,
+    "fetched_at": "2026-12-23T12:53:42.347489+00:00",
+    "new_artists": 0,
+    "new_tracks": 2,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261223_125336.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "2VR0LfCTo1wydVWvhseMSM",
+        "name": "If I Let You",
+        "artist": "The Womack Sisters",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02359d25b180ae95c95cde86b8"
+      },
+      {
+        "id": "5SQNoSGxrs1yaoXUBnSEPf",
+        "name": "Piano Sonata No. 1 in F Minor, Op. 2, No. 1: IV. Prestissimo",
+        "artist": "Ludwig van Beethoven, Rudolf Buchbinder",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02de56a410653159b4ef9de04d"
+      }
+    ]
+  },
+  {
     "id": 218,
     "fetched_at": "2026-12-22T13:12:25.204540+00:00",
     "new_artists": 1,
