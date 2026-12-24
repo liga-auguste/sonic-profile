@@ -1,5 +1,22 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 220,
+    "fetched_at": "2026-12-24T12:58:05.444335+00:00",
+    "new_artists": 0,
+    "new_tracks": 1,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261224_125800.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "5kA3J1H8NbuklF41HU74bB",
+        "name": "Don't Cry (feat. Maverick Sabre)",
+        "artist": "Olympia Vitalis, Maverick Sabre",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0237a49487c4cfe656b2f8f658"
+      }
+    ]
+  },
+  {
     "id": 219,
     "fetched_at": "2026-12-23T12:53:42.347489+00:00",
     "new_artists": 0,

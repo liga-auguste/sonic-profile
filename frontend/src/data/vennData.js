@@ -4,7 +4,6 @@ export const VENN_DATA = {
     "Black Sea Dahu",
     "Blanco White",
     "Charlie Cunningham",
-    "DOPE LEMON",
     "Geoffroy",
     "Gotts Street Park",
     "Hermanos Gutiérrez",
@@ -113,7 +112,7 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 19,
+    "S_only": 18,
     "M_only": 16,
     "L_only": 23,
     "SM": 13,
