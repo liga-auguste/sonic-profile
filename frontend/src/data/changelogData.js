@@ -1,5 +1,34 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 221,
+    "fetched_at": "2026-12-25T12:50:59.735427+00:00",
+    "new_artists": 0,
+    "new_tracks": 3,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261225_125055.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "1kwkqBSXw9rgInQ37DvNWw",
+        "name": "Soul II (Elan)",
+        "artist": "Sebastian Plano",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02301496bb08498e23c1613932"
+      },
+      {
+        "id": "5WuyeF4rW4viAEwL9GsDbK",
+        "name": "Blue Ducato",
+        "artist": "Moglii",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0293703b47d9a3e1c3effb11e8"
+      },
+      {
+        "id": "79DiDt5WgGywp6OUvlch1c",
+        "name": "No Room",
+        "artist": "Nana Adjoa",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e028934408b9e34693c2c41ab67"
+      }
+    ]
+  },
+  {
     "id": 220,
     "fetched_at": "2026-12-24T12:58:05.444335+00:00",
     "new_artists": 0,

@@ -23,6 +23,7 @@ export const VENN_DATA = {
   "M_only": [
     "Arleen Auger",
     "Buena Vista Social Club",
+    "Caoilfhionn Rose",
     "Chip Wickham",
     "GeeJay",
     "Gidon Kremer",
@@ -64,7 +65,6 @@ export const VENN_DATA = {
     "The Smile"
   ],
   "SM": [
-    "Caoilfhionn Rose",
     "Chloé Antoniotti",
     "Fink",
     "Jordan Rakei",
@@ -113,9 +113,9 @@ export const VENN_DATA = {
   ],
   "counts": {
     "S_only": 18,
-    "M_only": 16,
+    "M_only": 17,
     "L_only": 23,
-    "SM": 13,
+    "SM": 12,
     "SL": 6,
     "ML": 11,
     "ALL": 10
