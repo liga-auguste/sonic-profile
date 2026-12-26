@@ -57,22 +57,6 @@ export const SPOTIFY_DATA = {
       },
       {
         "rank": 4,
-        "id": "06Pi3BCsw9DHumd5UUpzmy",
-        "name": "Diamonds - Remix",
-        "artists": [
-          "LEISURE",
-          "DAWSON"
-        ],
-        "artist": "LEISURE, DAWSON",
-        "album": "Welcome to the Remixes",
-        "album_image": "https://i.scdn.co/image/ab67616d00001e02cfac4cd8b02dcabc7a694701",
-        "duration_ms": 204637,
-        "explicit": false,
-        "release_date": "2026-11-13",
-        "url": "https://open.spotify.com/track/06Pi3BCsw9DHumd5UUpzmy"
-      },
-      {
-        "rank": 5,
         "id": "5xgPxmdbYMOlwMv51udWPe",
         "name": "We Didn't Know",
         "artists": [
@@ -88,7 +72,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/5xgPxmdbYMOlwMv51udWPe"
       },
       {
-        "rank": 6,
+        "rank": 5,
         "id": "5cBeYTPwgbGXw6cZtGzIc3",
         "name": "Silencio",
         "artists": [
@@ -104,7 +88,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/5cBeYTPwgbGXw6cZtGzIc3"
       },
       {
-        "rank": 7,
+        "rank": 6,
         "id": "1BZjEPTMvieUXNq5zDU51M",
         "name": "Best Day Of My Life - Live at Union Chapel",
         "artists": [
@@ -119,7 +103,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/1BZjEPTMvieUXNq5zDU51M"
       },
       {
-        "rank": 8,
+        "rank": 7,
         "id": "77IdeFGMateyQrYJ60kQLY",
         "name": "A Slow Undo",
         "artists": [
@@ -134,7 +118,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/77IdeFGMateyQrYJ60kQLY"
       },
       {
-        "rank": 9,
+        "rank": 8,
         "id": "0YgU9E7YB8oe8UOTtemFNp",
         "name": "Running",
         "artists": [
@@ -149,7 +133,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/0YgU9E7YB8oe8UOTtemFNp"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "id": "3gGsKF599dGZh11RLYoUQb",
         "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 2. Arie. Quia respexit humilitatem (S)",
         "artists": [
@@ -167,7 +151,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/3gGsKF599dGZh11RLYoUQb"
       },
       {
-        "rank": 11,
+        "rank": 10,
         "id": "6EnOfLHtr6o4YG0eSLei7G",
         "name": "Flying :)) - Live at Union Chapel",
         "artists": [
@@ -182,7 +166,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/6EnOfLHtr6o4YG0eSLei7G"
       },
       {
-        "rank": 12,
+        "rank": 11,
         "id": "3XfUmCnlVZvvYNoUpn7tqA",
         "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 3. Arie. Quia fecit mihi magna (T)",
         "artists": [
@@ -200,7 +184,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/3XfUmCnlVZvvYNoUpn7tqA"
       },
       {
-        "rank": 13,
+        "rank": 12,
         "id": "6S3sNp9DlFu7fNPwCqJsJ1",
         "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 4. Chor. Et misericordia eius",
         "artists": [
@@ -218,7 +202,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/6S3sNp9DlFu7fNPwCqJsJ1"
       },
       {
-        "rank": 14,
+        "rank": 13,
         "id": "6fvwIA4jaGQoeNVkw8qfwo",
         "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 5. Arie. Fecit potentiam in bracchio suo (B)",
         "artists": [
@@ -236,22 +220,23 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/6fvwIA4jaGQoeNVkw8qfwo"
       },
       {
-        "rank": 15,
-        "id": "7qimqq0qw5k6C2QSmMnUAl",
-        "name": "Summer Song",
+        "rank": 14,
+        "id": "06Pi3BCsw9DHumd5UUpzmy",
+        "name": "Diamonds - Remix",
         "artists": [
-          "Rhye"
+          "LEISURE",
+          "DAWSON"
         ],
-        "artist": "Rhye",
-        "album": "JOY II",
-        "album_image": "https://i.scdn.co/image/ab67616d00001e02a28b3e01d566ac60e6a97613",
-        "duration_ms": 250589,
+        "artist": "LEISURE, DAWSON",
+        "album": "Welcome to the Remixes",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02cfac4cd8b02dcabc7a694701",
+        "duration_ms": 204637,
         "explicit": false,
-        "release_date": "2026-10-16",
-        "url": "https://open.spotify.com/track/7qimqq0qw5k6C2QSmMnUAl"
+        "release_date": "2026-11-13",
+        "url": "https://open.spotify.com/track/06Pi3BCsw9DHumd5UUpzmy"
       },
       {
-        "rank": 16,
+        "rank": 15,
         "id": "0bak6sBbZCXotPtL5f9KNW",
         "name": "Berceuse",
         "artists": [
@@ -266,7 +251,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/0bak6sBbZCXotPtL5f9KNW"
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "1BBrvOIWaf6NNA5eDMkZs0",
         "name": "Can’t Pretend - Live at Union Chapel",
         "artists": [
@@ -281,7 +266,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/1BBrvOIWaf6NNA5eDMkZs0"
       },
       {
-        "rank": 18,
+        "rank": 17,
         "id": "1sFWfr069nPs11fjtYhFwG",
         "name": "Magical Thinking - Bell Choir Version",
         "artists": [
@@ -296,7 +281,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/1sFWfr069nPs11fjtYhFwG"
       },
       {
-        "rank": 19,
+        "rank": 18,
         "id": "23X7ImLS3TiYluiahBp8Z5",
         "name": "Just Another Thing We Don’t Talk About - Live at Union Chapel",
         "artists": [
@@ -311,7 +296,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/23X7ImLS3TiYluiahBp8Z5"
       },
       {
-        "rank": 20,
+        "rank": 19,
         "id": "3BrpSCZgeEQVggDix3aVGF",
         "name": "Sundown - Remix",
         "artists": [
@@ -327,7 +312,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/3BrpSCZgeEQVggDix3aVGF"
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "4oWTjrKiPdrgYefpcUuGwT",
         "name": "Enemy - Live at Union Chapel",
         "artists": [
@@ -342,7 +327,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/4oWTjrKiPdrgYefpcUuGwT"
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "5IJCCnOsSF50lku7Mau7rr",
         "name": "Magnetised - Live at Union Chapel",
         "artists": [
@@ -357,7 +342,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/5IJCCnOsSF50lku7Mau7rr"
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "7rIpPHX93ixAu6KvRD0ynt",
         "name": "Playground Heartache",
         "artists": [
@@ -372,7 +357,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/7rIpPHX93ixAu6KvRD0ynt"
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "2VR0LfCTo1wydVWvhseMSM",
         "name": "If I Let You",
         "artists": [
@@ -387,7 +372,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/2VR0LfCTo1wydVWvhseMSM"
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "1mJA4txl5WPYDvnys0kExB",
         "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 6. Duett. Deposuit potentes de sede (A, T)",
         "artists": [
@@ -406,7 +391,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/1mJA4txl5WPYDvnys0kExB"
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "4USISU6XWGzE2J0aYdnBLY",
         "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 7. Arie. Suscepit Israel puerum suum (A)",
         "artists": [
@@ -424,7 +409,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/4USISU6XWGzE2J0aYdnBLY"
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "7qibVDw4PzCYOQOxxcAG1h",
         "name": "Smiling All The Way Back Home - Live at Union Chapel",
         "artists": [
@@ -439,7 +424,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/7qibVDw4PzCYOQOxxcAG1h"
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "1kwkqBSXw9rgInQ37DvNWw",
         "name": "Soul II (Elan)",
         "artists": [
@@ -454,7 +439,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/1kwkqBSXw9rgInQ37DvNWw"
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "5WuyeF4rW4viAEwL9GsDbK",
         "name": "Blue Ducato",
         "artists": [
@@ -469,7 +454,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/5WuyeF4rW4viAEwL9GsDbK"
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "0Zp1Jm25q26iyKag3rtZRp",
         "name": "Big Ideas",
         "artists": [
@@ -484,7 +469,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/0Zp1Jm25q26iyKag3rtZRp"
       },
       {
-        "rank": 31,
+        "rank": 30,
         "id": "0op3RkwE3XH8NeVjxosA6g",
         "name": "Für Lea",
         "artists": [
@@ -499,7 +484,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/0op3RkwE3XH8NeVjxosA6g"
       },
       {
-        "rank": 32,
+        "rank": 31,
         "id": "2AS0D8bjZ1zWFX8X0XX7RM",
         "name": "Low Tide",
         "artists": [
@@ -515,7 +500,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/2AS0D8bjZ1zWFX8X0XX7RM"
       },
       {
-        "rank": 33,
+        "rank": 32,
         "id": "2ayngoXdpW6oXao8OLZTW4",
         "name": "Delle Am Helm",
         "artists": [
@@ -531,7 +516,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/2ayngoXdpW6oXao8OLZTW4"
       },
       {
-        "rank": 34,
+        "rank": 33,
         "id": "2izgcKoozmaERvG8Tfizfv",
         "name": "To See You Again",
         "artists": [
@@ -546,7 +531,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/2izgcKoozmaERvG8Tfizfv"
       },
       {
-        "rank": 35,
+        "rank": 34,
         "id": "3UIdWpxI7zXGVItoRQ3FFI",
         "name": "eau miroir",
         "artists": [
@@ -561,7 +546,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/3UIdWpxI7zXGVItoRQ3FFI"
       },
       {
-        "rank": 36,
+        "rank": 35,
         "id": "3hj7IjtBOcUjwWJOtoSZK1",
         "name": "One in a Million - Remix",
         "artists": [
@@ -577,7 +562,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/3hj7IjtBOcUjwWJOtoSZK1"
       },
       {
-        "rank": 37,
+        "rank": 36,
         "id": "40UlFC0dIxv7lAEJaPZLnm",
         "name": "Alone in Kyoto",
         "artists": [
@@ -592,7 +577,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/40UlFC0dIxv7lAEJaPZLnm"
       },
       {
-        "rank": 38,
+        "rank": 37,
         "id": "5Tt0oFkdpdDWLXt5n0HP8g",
         "name": "Do It",
         "artists": [
@@ -607,7 +592,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/5Tt0oFkdpdDWLXt5n0HP8g"
       },
       {
-        "rank": 39,
+        "rank": 38,
         "id": "6gTr14ekONIu6xvLlZEGH9",
         "name": "Ride It Out - Remix",
         "artists": [
@@ -623,7 +608,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/6gTr14ekONIu6xvLlZEGH9"
       },
       {
-        "rank": 40,
+        "rank": 39,
         "id": "7B32ckntos5QYbV9o7GF3q",
         "name": "Are You My Woman? (Tell Me So)",
         "artists": [
@@ -638,7 +623,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/7B32ckntos5QYbV9o7GF3q"
       },
       {
-        "rank": 41,
+        "rank": 40,
         "id": "5kA3J1H8NbuklF41HU74bB",
         "name": "Don't Cry (feat. Maverick Sabre)",
         "artists": [
@@ -654,7 +639,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/5kA3J1H8NbuklF41HU74bB"
       },
       {
-        "rank": 42,
+        "rank": 41,
         "id": "79DiDt5WgGywp6OUvlch1c",
         "name": "No Room",
         "artists": [
@@ -669,7 +654,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/79DiDt5WgGywp6OUvlch1c"
       },
       {
-        "rank": 43,
+        "rank": 42,
         "id": "6DkrFXlk6izC2ly1xSjHJd",
         "name": "I'll see you in 21 days",
         "artists": [
@@ -684,7 +669,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/6DkrFXlk6izC2ly1xSjHJd"
       },
       {
-        "rank": 44,
+        "rank": 43,
         "id": "0X6u0LloVdzZvaUVFX5L3S",
         "name": "Sinfonie D-Dur, Wq. 183: Sinfonie D-Dur, Wq. 183: I. Allegro di molto",
         "artists": [
@@ -701,7 +686,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/0X6u0LloVdzZvaUVFX5L3S"
       },
       {
-        "rank": 45,
+        "rank": 44,
         "id": "1PzWE6FRyQzyUIQ60DSceN",
         "name": "Arbeit nervt",
         "artists": [
@@ -716,7 +701,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/1PzWE6FRyQzyUIQ60DSceN"
       },
       {
-        "rank": 46,
+        "rank": 45,
         "id": "5SQNoSGxrs1yaoXUBnSEPf",
         "name": "Piano Sonata No. 1 in F Minor, Op. 2, No. 1: IV. Prestissimo",
         "artists": [
@@ -732,7 +717,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/5SQNoSGxrs1yaoXUBnSEPf"
       },
       {
-        "rank": 47,
+        "rank": 46,
         "id": "0mmTonrYPRkCOAiEabsDZd",
         "name": "Anémone",
         "artists": [
@@ -747,7 +732,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/0mmTonrYPRkCOAiEabsDZd"
       },
       {
-        "rank": 48,
+        "rank": 47,
         "id": "489E9FsrCnbYyzZP2xULZg",
         "name": "Spend More Time With Your Friends",
         "artists": [
@@ -762,7 +747,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/489E9FsrCnbYyzZP2xULZg"
       },
       {
-        "rank": 49,
+        "rank": 48,
         "id": "52JNz2JSYdRVDQwGb2KKPd",
         "name": "December Sunshine",
         "artists": [
@@ -778,7 +763,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/track/52JNz2JSYdRVDQwGb2KKPd"
       },
       {
-        "rank": 50,
+        "rank": 49,
         "id": "7mHkXZM25nbzJYFL8Hu7Hg",
         "name": "Perfect Dark - New York Version",
         "artists": [
@@ -791,6 +776,21 @@ export const SPOTIFY_DATA = {
         "explicit": false,
         "release_date": "2024-10-25",
         "url": "https://open.spotify.com/track/7mHkXZM25nbzJYFL8Hu7Hg"
+      },
+      {
+        "rank": 50,
+        "id": "6GhXHDb0PcuNGSaqaLkweE",
+        "name": "Phoenix",
+        "artists": [
+          "JIM"
+        ],
+        "artist": "JIM",
+        "album": "Love Makes Magic",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02b83f0a05fc2b9b5066e0b1e1",
+        "duration_ms": 220670,
+        "explicit": false,
+        "release_date": "2023-06-02",
+        "url": "https://open.spotify.com/track/6GhXHDb0PcuNGSaqaLkweE"
       }
     ],
     "half": [
@@ -2331,21 +2331,6 @@ export const SPOTIFY_DATA = {
     "month": [
       {
         "rank": 1,
-        "id": "7b04D0yLktCUpvxQBhmG7R",
-        "name": "LEISURE",
-        "image": "https://i.scdn.co/image/ab6761610000e5ebf6589d1d011c7568f9d8c113",
-        "genres": [
-          "indie",
-          "indie pop",
-          "electronic",
-          "downtempo",
-          "new zealand"
-        ],
-        "followers": 0,
-        "url": "https://open.spotify.com/artist/7b04D0yLktCUpvxQBhmG7R"
-      },
-      {
-        "rank": 2,
         "id": "2txHhyCwHjUEpJjWrEyqyX",
         "name": "Tom Odell",
         "image": "https://i.scdn.co/image/ab6761610000e5eb89633578648b0b51f53d167f",
@@ -2360,7 +2345,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/2txHhyCwHjUEpJjWrEyqyX"
       },
       {
-        "rank": 3,
+        "rank": 2,
         "id": "5DN6qP3OzoKVYXF3o2KCXp",
         "name": "Felix Rösch",
         "image": "https://i.scdn.co/image/ab6761610000e5eb9c4f973a65cf32df0ce63fef",
@@ -2372,6 +2357,21 @@ export const SPOTIFY_DATA = {
         ],
         "followers": 0,
         "url": "https://open.spotify.com/artist/5DN6qP3OzoKVYXF3o2KCXp"
+      },
+      {
+        "rank": 3,
+        "id": "7b04D0yLktCUpvxQBhmG7R",
+        "name": "LEISURE",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebf6589d1d011c7568f9d8c113",
+        "genres": [
+          "indie",
+          "indie pop",
+          "electronic",
+          "downtempo",
+          "new zealand"
+        ],
+        "followers": 0,
+        "url": "https://open.spotify.com/artist/7b04D0yLktCUpvxQBhmG7R"
       },
       {
         "rank": 4,
@@ -2458,21 +2458,6 @@ export const SPOTIFY_DATA = {
       },
       {
         "rank": 11,
-        "id": "2AcUPzkVWo81vumdzeLLRN",
-        "name": "Rhye",
-        "image": "https://i.scdn.co/image/ab6761610000e5eb8e2b3c095f8a891f4dd86a7b",
-        "genres": [
-          "soul",
-          "chillout",
-          "indie",
-          "alternative rnb",
-          "pop"
-        ],
-        "followers": 0,
-        "url": "https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN"
-      },
-      {
-        "rank": 12,
         "id": "2lqfQz54rl5cbkhEgUefAE",
         "name": "Wiebke Lehmkuhl",
         "image": "https://i.scdn.co/image/ab67616d00001e020321b3c3de4534316f4e60dd",
@@ -2481,7 +2466,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/2lqfQz54rl5cbkhEgUefAE"
       },
       {
-        "rank": 13,
+        "rank": 12,
         "id": "5UA8O7xDhZ74ebRYT0XOxB",
         "name": "Common Saints",
         "image": "https://i.scdn.co/image/ab6761610000e5ebe3bfb81f1e1fa1ccc8b1f693",
@@ -2493,7 +2478,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/5UA8O7xDhZ74ebRYT0XOxB"
       },
       {
-        "rank": 14,
+        "rank": 13,
         "id": "3ccVtqcqedranb7y8eywJ5",
         "name": "Blanco White",
         "image": "https://i.scdn.co/image/ab6761610000e5eb12205cb471ab2a38ac9f3bf2",
@@ -2506,7 +2491,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/3ccVtqcqedranb7y8eywJ5"
       },
       {
-        "rank": 15,
+        "rank": 14,
         "id": "7bPs6jf983f0bjRAt1yxDM",
         "name": "Patrick Watson",
         "image": "https://i.scdn.co/image/ab6761610000e5eb9c03a1f4bbef91ba5451a9c2",
@@ -2521,7 +2506,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/7bPs6jf983f0bjRAt1yxDM"
       },
       {
-        "rank": 16,
+        "rank": 15,
         "id": "2DwbPVZ7uyW2B0AgoHuzLn",
         "name": "Olive Jones",
         "image": "https://i.scdn.co/image/ab6761610000e5eb70efd9d39ef9b0df3a8a75e4",
@@ -2536,7 +2521,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/2DwbPVZ7uyW2B0AgoHuzLn"
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "2t9yJDJIEtvPmr2iRIdqBf",
         "name": "Fink",
         "image": "https://i.scdn.co/image/ab6761610000e5eb442d7e695f5048559d24f0d5",
@@ -2551,7 +2536,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/2t9yJDJIEtvPmr2iRIdqBf"
       },
       {
-        "rank": 18,
+        "rank": 17,
         "id": "7H3z77VbkJcCcFilmKqKNM",
         "name": "Pale Jay",
         "image": "https://i.scdn.co/image/ab6761610000e5eb384a54c426ba5cd3edfa78ed",
@@ -2564,7 +2549,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/7H3z77VbkJcCcFilmKqKNM"
       },
       {
-        "rank": 19,
+        "rank": 18,
         "id": "587PA35pRGL1JwQr6idJbb",
         "name": "NEIL FRANCES",
         "image": "https://i.scdn.co/image/ab6761610000e5eb30a5a51cd9f9998007285593",
@@ -2579,7 +2564,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/587PA35pRGL1JwQr6idJbb"
       },
       {
-        "rank": 20,
+        "rank": 19,
         "id": "5JrIBQLdYU5SkSdu0zrO70",
         "name": "Black Sea Dahu",
         "image": "https://i.scdn.co/image/ab6761610000e5eb96125dd9ac6b2b8c6f4f347d",
@@ -2593,7 +2578,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/5JrIBQLdYU5SkSdu0zrO70"
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "6gLleDsNwfehG7vWuK2zQe",
         "name": "Re:um",
         "image": "https://i.scdn.co/image/ab6761610000e5eb28902c63f0aef7eb7a40618b",
@@ -2605,7 +2590,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/6gLleDsNwfehG7vWuK2zQe"
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "3x8FbPjh2Qz55XMdE2Yalj",
         "name": "Nick Mulvey",
         "image": "https://i.scdn.co/image/ab6761610000e5ebf87cf4ad125bd44b5176fe01",
@@ -2620,7 +2605,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/3x8FbPjh2Qz55XMdE2Yalj"
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "24icoQNJSEWNu3XvqKBR68",
         "name": "Jordan Rakei",
         "image": "https://i.scdn.co/image/ab6761610000e5eb36df3b7306689e78f012c7fe",
@@ -2634,7 +2619,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/24icoQNJSEWNu3XvqKBR68"
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "4vDyelI0fvbfPTtaaRBe9B",
         "name": "Chloé Antoniotti",
         "image": "https://i.scdn.co/image/ab6761610000e5ebd132aefcbe3cb8a7873cf423",
@@ -2647,7 +2632,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/4vDyelI0fvbfPTtaaRBe9B"
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "6AE7CSJUwDMnTXV4yKVLLv",
         "name": "Thomas Azier",
         "image": "https://i.scdn.co/image/ab6761610000e5ebfa716901443b8c4a40030f9b",
@@ -2656,7 +2641,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/6AE7CSJUwDMnTXV4yKVLLv"
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "78CiW0UJbHspFaVuVexOK6",
         "name": "Charlie Cunningham",
         "image": "https://i.scdn.co/image/ab6761610000e5eb01086a00a1090a97c1b9507e",
@@ -2671,7 +2656,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/78CiW0UJbHspFaVuVexOK6"
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "7lDQhKVaKvuNDftiiZVrYy",
         "name": "Snazzy",
         "image": "https://i.scdn.co/image/ab6761610000e5ebf148e4560dbdcc8873ede720",
@@ -2683,7 +2668,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/7lDQhKVaKvuNDftiiZVrYy"
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "7mnuMLgvXdCWzyB4sQCG7k",
         "name": "TWO LANES",
         "image": "https://i.scdn.co/image/ab6761610000e5ebe757807861d6774353682e21",
@@ -2692,13 +2677,28 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k"
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "1FjMgsUfnOoSWTHuVzAukf",
         "name": "Vetle Nærø",
         "image": "https://i.scdn.co/image/ab6761610000e5ebeae93520786d08b9d02403bd",
         "genres": [],
         "followers": 0,
         "url": "https://open.spotify.com/artist/1FjMgsUfnOoSWTHuVzAukf"
+      },
+      {
+        "rank": 29,
+        "id": "2AcUPzkVWo81vumdzeLLRN",
+        "name": "Rhye",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb8e2b3c095f8a891f4dd86a7b",
+        "genres": [
+          "soul",
+          "chillout",
+          "indie",
+          "alternative rnb",
+          "pop"
+        ],
+        "followers": 0,
+        "url": "https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN"
       },
       {
         "rank": 30,
@@ -4343,7 +4343,7 @@ export const SPOTIFY_DATA = {
   "genres": [
     {
       "name": "indie / folk",
-      "share": 36.6,
+      "share": 36.5,
       "hue": 140,
       "chroma": 0.15,
       "artists": [
@@ -4367,7 +4367,7 @@ export const SPOTIFY_DATA = {
     },
     {
       "name": "classical / baroque",
-      "share": 23.3,
+      "share": 23.2,
       "hue": 280,
       "chroma": 0.03,
       "artists": [
@@ -4403,7 +4403,7 @@ export const SPOTIFY_DATA = {
     },
     {
       "name": "hip-hop",
-      "share": 1.2,
+      "share": 1.3,
       "hue": 320,
       "chroma": 0.15,
       "artists": [
@@ -4438,14 +4438,6 @@ export const SPOTIFY_DATA = {
       "hue": 185
     },
     {
-      "name": "Rhye",
-      "x": 0.95,
-      "y": 0.935,
-      "size": 15,
-      "era": "long-time favorite",
-      "hue": 185
-    },
-    {
       "name": "Tom Odell",
       "x": 0.95,
       "y": 0.95,
@@ -4473,6 +4465,14 @@ export const SPOTIFY_DATA = {
       "name": "LEISURE",
       "x": 0.95,
       "y": 0.63,
+      "size": 12,
+      "era": "long-time favorite",
+      "hue": 185
+    },
+    {
+      "name": "Rhye",
+      "x": 0.95,
+      "y": 0.602,
       "size": 12,
       "era": "long-time favorite",
       "hue": 185
@@ -4542,6 +4542,14 @@ export const SPOTIFY_DATA = {
       "hue": 185
     },
     {
+      "name": "JIM",
+      "x": 0.44,
+      "y": 0.932,
+      "size": 6,
+      "era": "recent obsession",
+      "hue": 340
+    },
+    {
       "name": "NEIL FRANCES",
       "x": 0.95,
       "y": 0.05,
@@ -4588,14 +4596,6 @@ export const SPOTIFY_DATA = {
       "size": 6,
       "era": "recent obsession",
       "hue": 340
-    },
-    {
-      "name": "Tal Arditi",
-      "x": 0.663,
-      "y": 0.278,
-      "size": 6,
-      "era": "long-time favorite",
-      "hue": 185
     }
   ],
   "currently_playing": null,
@@ -4611,7 +4611,7 @@ export const SPOTIFY_DATA = {
     "releaseYearOldest": 1962,
     "releaseYearNewest": 2026,
     "releaseYearPeak": 2026,
-    "fetched_at": "2026-12-25T12:50:55.388295+00:00",
+    "fetched_at": "2026-12-26T12:08:21.075974+00:00",
     "hoursChart": [
       273,
       164,
@@ -4634,7 +4634,7 @@ export const SPOTIFY_DATA = {
       485,
       391,
       241,
-      254,
+      255,
       380,
       391
     ],
