@@ -2565,20 +2565,6 @@ export const SPOTIFY_DATA = {
       },
       {
         "rank": 19,
-        "id": "5JrIBQLdYU5SkSdu0zrO70",
-        "name": "Black Sea Dahu",
-        "image": "https://i.scdn.co/image/ab6761610000e5eb96125dd9ac6b2b8c6f4f347d",
-        "genres": [
-          "swiss",
-          "folk",
-          "indie folk",
-          "indie"
-        ],
-        "followers": 0,
-        "url": "https://open.spotify.com/artist/5JrIBQLdYU5SkSdu0zrO70"
-      },
-      {
-        "rank": 20,
         "id": "6gLleDsNwfehG7vWuK2zQe",
         "name": "Re:um",
         "image": "https://i.scdn.co/image/ab6761610000e5eb28902c63f0aef7eb7a40618b",
@@ -2590,7 +2576,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/6gLleDsNwfehG7vWuK2zQe"
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "3x8FbPjh2Qz55XMdE2Yalj",
         "name": "Nick Mulvey",
         "image": "https://i.scdn.co/image/ab6761610000e5ebf87cf4ad125bd44b5176fe01",
@@ -2605,7 +2591,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/3x8FbPjh2Qz55XMdE2Yalj"
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "24icoQNJSEWNu3XvqKBR68",
         "name": "Jordan Rakei",
         "image": "https://i.scdn.co/image/ab6761610000e5eb36df3b7306689e78f012c7fe",
@@ -2619,7 +2605,7 @@ export const SPOTIFY_DATA = {
         "url": "https://open.spotify.com/artist/24icoQNJSEWNu3XvqKBR68"
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "4vDyelI0fvbfPTtaaRBe9B",
         "name": "Chloé Antoniotti",
         "image": "https://i.scdn.co/image/ab6761610000e5ebd132aefcbe3cb8a7873cf423",
@@ -2630,6 +2616,20 @@ export const SPOTIFY_DATA = {
         ],
         "followers": 0,
         "url": "https://open.spotify.com/artist/4vDyelI0fvbfPTtaaRBe9B"
+      },
+      {
+        "rank": 23,
+        "id": "5JrIBQLdYU5SkSdu0zrO70",
+        "name": "Black Sea Dahu",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb96125dd9ac6b2b8c6f4f347d",
+        "genres": [
+          "swiss",
+          "folk",
+          "indie folk",
+          "indie"
+        ],
+        "followers": 0,
+        "url": "https://open.spotify.com/artist/5JrIBQLdYU5SkSdu0zrO70"
       },
       {
         "rank": 24,
@@ -4343,7 +4343,7 @@ export const SPOTIFY_DATA = {
   "genres": [
     {
       "name": "indie / folk",
-      "share": 36.5,
+      "share": 36.4,
       "hue": 140,
       "chroma": 0.15,
       "artists": [
@@ -4355,7 +4355,7 @@ export const SPOTIFY_DATA = {
     },
     {
       "name": "soul / R&B",
-      "share": 23.9,
+      "share": 24.0,
       "hue": 18,
       "chroma": 0.16,
       "artists": [
@@ -4379,7 +4379,7 @@ export const SPOTIFY_DATA = {
     },
     {
       "name": "electronic",
-      "share": 9.4,
+      "share": 9.5,
       "hue": 265,
       "chroma": 0.15,
       "artists": [
@@ -4611,7 +4611,7 @@ export const SPOTIFY_DATA = {
     "releaseYearOldest": 1962,
     "releaseYearNewest": 2026,
     "releaseYearPeak": 2026,
-    "fetched_at": "2026-12-26T12:08:21.075974+00:00",
+    "fetched_at": "2026-12-27T12:22:41.235892+00:00",
     "hoursChart": [
       273,
       164,
@@ -4621,14 +4621,14 @@ export const SPOTIFY_DATA = {
       17,
       23,
       164,
-      362,
-      318,
+      368,
+      331,
       282,
       457,
       485,
-      512,
-      494,
-      517,
+      519,
+      496,
+      519,
       443,
       401,
       485,
