@@ -37,7 +37,8 @@ export const VENN_DATA = {
     "Olympia Vitalis",
     "Paris Pick",
     "Shob",
-    "Tony Bennett"
+    "Tony Bennett",
+    "Vicky Sometani"
   ],
   "L_only": [
     "AURORA",
@@ -75,8 +76,7 @@ export const VENN_DATA = {
     "Paavo Järvi",
     "RIAS Kammerchor",
     "Rudolf Buchbinder",
-    "Snazzy",
-    "Vicky Sometani"
+    "Snazzy"
   ],
   "SL": [
     "Dekker",
@@ -95,6 +95,7 @@ export const VENN_DATA = {
     "Hania Rani",
     "Loma",
     "Max Richter",
+    "Orchestra of the Age of Enlightenment",
     "Radiohead",
     "Robert Simpson",
     "Víkingur Ólafsson"
@@ -107,17 +108,16 @@ export const VENN_DATA = {
     "LEISURE",
     "Martin Luke Brown",
     "NEIL FRANCES",
-    "Orchestra of the Age of Enlightenment",
     "Rhye",
     "Tom Odell"
   ],
   "counts": {
     "S_only": 18,
-    "M_only": 17,
+    "M_only": 18,
     "L_only": 23,
-    "SM": 12,
+    "SM": 11,
     "SL": 6,
-    "ML": 11,
-    "ALL": 10
+    "ML": 12,
+    "ALL": 9
   }
 };
