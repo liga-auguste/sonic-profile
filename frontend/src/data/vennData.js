@@ -3,15 +3,11 @@ export const VENN_DATA = {
   "S_only": [
     "Black Sea Dahu",
     "Blanco White",
-    "Geoffroy",
-    "Gotts Street Park",
     "Hermanos Gutiérrez",
-    "Honahlei",
+    "Ludwig van Beethoven",
     "Pale Jay",
-    "Patrick Watson",
     "Re:um",
     "TWO LANES",
-    "Tora",
     "Vetle Nærø",
     "Westerman",
     "Wiebke Lehmkuhl",
@@ -22,7 +18,6 @@ export const VENN_DATA = {
     "Buena Vista Social Club",
     "Caoilfhionn Rose",
     "Chip Wickham",
-    "GeeJay",
     "Gidon Kremer",
     "JONES",
     "Junger Kammerchor Rhein-Neckar",
@@ -33,6 +28,7 @@ export const VENN_DATA = {
     "Michael Kiwanuka",
     "Olympia Vitalis",
     "Paris Pick",
+    "Rudolf Buchbinder",
     "Shob",
     "Tony Bennett",
     "Vicky Sometani"
@@ -44,15 +40,18 @@ export const VENN_DATA = {
     "Bill Laurance",
     "Billie Eilish",
     "Chris Staples",
+    "Dekker",
     "Flyte",
     "Gester Martin",
     "Gizmo Varillas",
     "Jasmine Myra",
     "John Rutter",
     "Lambert",
+    "Leif Vollebekk",
     "London Grammar",
     "London Symphony Orchestra",
     "Monteverdi Choir",
+    "Nick Mulvey",
     "Octave Lissner",
     "Ola Gjeilo",
     "Olivia Dean",
@@ -60,11 +59,13 @@ export const VENN_DATA = {
     "Parcels",
     "Rikas",
     "Sufjan Stevens",
+    "Tal Arditi",
     "The Smile"
   ],
   "SM": [
     "Chloé Antoniotti",
     "Fink",
+    "Gotts Street Park",
     "Jordan Rakei",
     "Martin Kohlstedt",
     "Massive Attack",
@@ -72,15 +73,10 @@ export const VENN_DATA = {
     "Olive Jones",
     "Paavo Järvi",
     "RIAS Kammerchor",
-    "Rudolf Buchbinder",
     "Snazzy"
   ],
   "SL": [
-    "Dekker",
-    "Leif Vollebekk",
-    "Nick Mulvey",
     "RIO KOSTA",
-    "Tal Arditi",
     "Tom Misch"
   ],
   "ML": [
@@ -109,11 +105,11 @@ export const VENN_DATA = {
     "Tom Odell"
   ],
   "counts": {
-    "S_only": 15,
+    "S_only": 11,
     "M_only": 18,
-    "L_only": 23,
+    "L_only": 27,
     "SM": 11,
-    "SL": 6,
+    "SL": 2,
     "ML": 12,
     "ALL": 9
   }

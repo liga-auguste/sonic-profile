@@ -1,5 +1,53 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 226,
+    "fetched_at": "2026-12-30T13:25:49.568742+00:00",
+    "new_artists": 1,
+    "new_tracks": 5,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261230_132545.json",
+    "artists": [
+      {
+        "id": "2wOqMjp9TyABvtHdOSOTUS",
+        "name": "Ludwig van Beethoven",
+        "image": "https://i.scdn.co/image/ab6761610000e5eba636b0b244253f602a629796",
+        "genres": []
+      }
+    ],
+    "tracks": [
+      {
+        "id": "05RqxbD8MXnHmkD50x09He",
+        "name": "Theme From \"Shaft\" - Remastered 1991 Album Version",
+        "artist": "Isaac Hayes",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e021233151b52a1c8ec04b3bb60"
+      },
+      {
+        "id": "0rYb5OpyF8XeCo7CfbzGc7",
+        "name": "Pass the Peas - Live",
+        "artist": "Maceo Parker",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0241cd72d03e2d066417262b70"
+      },
+      {
+        "id": "22XywMmmOaJ8vdTzTyvNsi",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 8. Chor. Gloria Patri et Filio",
+        "artist": "Carl Philipp Emanuel Bach, RIAS Kammerchor, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      },
+      {
+        "id": "2ktZ5vQB3UF4mIjTH8U0yx",
+        "name": "Magnificat, Wq. 215: Magnificat, Wq. 215: 9. Chor. Sicut erat in principio",
+        "artist": "Carl Philipp Emanuel Bach, RIAS Kammerchor, Akademie für Alte Musik Berlin, Hans-Christoph Rademann",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e0232cdf02eeff7a5373e21a065"
+      },
+      {
+        "id": "3GdogCZTpPHBODiiEJbqQm",
+        "name": "Teardrops",
+        "artist": "NEIL FRANCES",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e023feee87ba987459cd681b071"
+      }
+    ]
+  },
+  {
     "id": 225,
     "fetched_at": "2026-12-29T14:14:48.884590+00:00",
     "new_artists": 0,
