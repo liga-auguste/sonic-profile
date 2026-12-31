@@ -1,5 +1,22 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 227,
+    "fetched_at": "2026-12-31T13:41:03.982006+00:00",
+    "new_artists": 0,
+    "new_tracks": 1,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20261231_134059.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "0S8AJYklLvEHIA6J2Mfirx",
+        "name": "Under Our Pillows",
+        "artist": "The Smile",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02ec5757cdfeb9a29df135c96d"
+      }
+    ]
+  },
+  {
     "id": 226,
     "fetched_at": "2026-12-30T13:25:49.568742+00:00",
     "new_artists": 1,

@@ -3,12 +3,12 @@ export const VENN_DATA = {
   "S_only": [
     "Black Sea Dahu",
     "Blanco White",
+    "Gotts Street Park",
     "Hermanos Gutiérrez",
     "Ludwig van Beethoven",
     "Pale Jay",
     "Re:um",
     "TWO LANES",
-    "Vetle Nærø",
     "Westerman",
     "Wiebke Lehmkuhl",
     "Σtella"
@@ -24,6 +24,7 @@ export const VENN_DATA = {
     "Leon Bridges",
     "Lou Ella",
     "Marc Rebillet",
+    "Martin Kohlstedt",
     "Matthew Halsall",
     "Michael Kiwanuka",
     "Olympia Vitalis",
@@ -50,6 +51,7 @@ export const VENN_DATA = {
     "Leif Vollebekk",
     "London Grammar",
     "London Symphony Orchestra",
+    "Max Richter",
     "Monteverdi Choir",
     "Nick Mulvey",
     "Octave Lissner",
@@ -59,21 +61,19 @@ export const VENN_DATA = {
     "Parcels",
     "Rikas",
     "Sufjan Stevens",
-    "Tal Arditi",
-    "The Smile"
+    "Tal Arditi"
   ],
   "SM": [
     "Chloé Antoniotti",
     "Fink",
-    "Gotts Street Park",
     "Jordan Rakei",
-    "Martin Kohlstedt",
     "Massive Attack",
     "Mynolia",
     "Olive Jones",
     "Paavo Järvi",
     "RIAS Kammerchor",
-    "Snazzy"
+    "Snazzy",
+    "Svaneborg Kardyb"
   ],
   "SL": [
     "RIO KOSTA",
@@ -87,10 +87,10 @@ export const VENN_DATA = {
     "Dojo Cuts",
     "Hania Rani",
     "Loma",
-    "Max Richter",
     "Orchestra of the Age of Enlightenment",
     "Radiohead",
     "Robert Simpson",
+    "The Smile",
     "Víkingur Ólafsson"
   ],
   "ALL": [
@@ -106,9 +106,9 @@ export const VENN_DATA = {
   ],
   "counts": {
     "S_only": 11,
-    "M_only": 18,
+    "M_only": 19,
     "L_only": 27,
-    "SM": 11,
+    "SM": 10,
     "SL": 2,
     "ML": 12,
     "ALL": 9
