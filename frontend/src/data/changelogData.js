@@ -1,5 +1,22 @@
 export const CHANGELOG_DATA = [
   {
+    "id": 228,
+    "fetched_at": "2027-01-01T14:12:05.400760+00:00",
+    "new_artists": 0,
+    "new_tracks": 1,
+    "new_plays": 0,
+    "snapshot_file": "spotify_data_20270101_141201.json",
+    "artists": [],
+    "tracks": [
+      {
+        "id": "1KQ29OpmsCJtieDniyU9K6",
+        "name": "Piano Sonata No. 1 in F Minor, Op. 2, No. 1: IV. Prestissimo",
+        "artist": "Ludwig van Beethoven, Rudolf Buchbinder",
+        "album_image": "https://i.scdn.co/image/ab67616d00001e02fa1bf74976e9e7aa3847bedc"
+      }
+    ]
+  },
+  {
     "id": 227,
     "fetched_at": "2026-12-31T13:41:03.982006+00:00",
     "new_artists": 0,
