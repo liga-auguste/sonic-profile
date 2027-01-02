@@ -4435,7 +4435,7 @@ export const SPOTIFY_DATA = {
     "releaseYearOldest": 1962,
     "releaseYearNewest": 2026,
     "releaseYearPeak": 2026,
-    "fetched_at": "2027-01-01T14:12:01.136548+00:00",
+    "fetched_at": "2027-01-02T12:48:52.211036+00:00",
     "hoursChart": [
       273,
       164,
